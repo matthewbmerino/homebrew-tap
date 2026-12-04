@@ -1,9 +1,9 @@
 class AgentLume < Formula
   desc "Screen-edge glow when an AI agent finishes, needs approval, or fails"
   homepage "https://github.com/matthewbmerino/agent-lume"
-  version "1.4.0"
-  url "https://github.com/matthewbmerino/agent-lume/releases/download/v1.4.0/agent-lume-macos-arm64.tar.gz"
-  sha256 "8b3584af723df4bf3cfbafc7b04b437ee71d60c4503a9161ea2e43efb7767b94"
+  version "1.5.0"
+  url "https://github.com/matthewbmerino/agent-lume/releases/download/v1.5.0/agent-lume-macos-arm64.tar.gz"
+  sha256 "0c6c2dcfb91db015210275f7be8f5473a23d2f7ac5187e98175d93192ba578f6"
   license "MIT"
 
   depends_on :macos
@@ -28,8 +28,9 @@ class AgentLume < Formula
   end
 
   test do
-    assert_match "agent-lume 1.4.0", shell_output("#{bin}/agent-lume version")
+    assert_match "agent-lume 1.5.0", shell_output("#{bin}/agent-lume version")
     assert_match "agent=approval", shell_output("#{bin}/agent-lume notify --agent approval --dry-run")
     assert_match "mode=calm", shell_output("#{bin}/agent-lume notify --agent claude --dry-run")
+    assert_match "shape=notch", shell_output("#{bin}/agent-lume notify --agent claude --shape notch --dry-run")
   end
 end
