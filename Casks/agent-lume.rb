@@ -12,8 +12,11 @@ cask "agent-lume" do
 
   app "Agent Lume.app"
 
+  uninstall quit: "com.matthewmerino.agentlume"
+
   zap trash: [
     "~/Library/Application Support/Agent Lume",
+    "~/Library/Caches/com.matthewmerino.agentlume",
     "~/Library/Preferences/com.matthewmerino.agentlume.plist",
   ]
 end
