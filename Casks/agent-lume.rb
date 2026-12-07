@@ -1,8 +1,8 @@
 cask "agent-lume" do
-  version "1.0.1,12"
-  sha256 "4757241e57e89ffa504b12f5298e04c58a776fc0b341373482e67875a50a4b57"
+  version "1.0.2,13"
+  sha256 "9ba81e31e7280458bff33bce1eda813ce3e9ff12dcfe0a8aeabd492cb7b24d3f"
 
-  url "https://matthewmerino.com/agent-lume/releases/AgentLume-1.0.1.dmg"
+  url "https://matthewmerino.com/agent-lume/releases/AgentLume-1.0.2.dmg"
   name "Agent Lume"
   desc "Quiet ambient lighting for AI coding agents on macOS"
   homepage "https://matthewmerino.com/agent-lume/"
