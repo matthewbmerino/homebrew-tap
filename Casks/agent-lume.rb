@@ -1,8 +1,8 @@
 cask "agent-lume" do
-  version "1.0.4,15"
-  sha256 "7f00709bff76ace095450118eb200f0c9a48c31148e738b199f18a2780192488"
+  version "1.0.5,16"
+  sha256 "51368db022ea18b864646bc6a8ca4c8e253ba98985750334a15746c1486c1238"
 
-  url "https://matthewmerino.com/agent-lume/releases/AgentLume-1.0.4.dmg"
+  url "https://matthewmerino.com/agent-lume/releases/AgentLume-1.0.5.dmg"
   name "Agent Lume"
   desc "Quiet ambient lighting for AI coding agents on macOS"
   homepage "https://matthewmerino.com/agent-lume/"
@@ -15,6 +15,7 @@ cask "agent-lume" do
   uninstall quit: "com.matthewmerino.agentlume"
 
   zap trash: [
+    "~/.agent-lume",
     "~/Library/Application Support/Agent Lume",
     "~/Library/Caches/com.matthewmerino.agentlume",
     "~/Library/Preferences/com.matthewmerino.agentlume.plist",
